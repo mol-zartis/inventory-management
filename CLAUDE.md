@@ -72,3 +72,6 @@ npm install && npm run dev
 - Status: green/blue/yellow/red
 - Charts: Custom SVG, CSS Grid for layouts
 - No emojis in UI
+
+## Code Style
+- Always document non-obvious logic changes with a short inline comment (workarounds, subtle invariants, hidden constraints, surprising behavior). Skip comments where well-named identifiers already explain the intent.
